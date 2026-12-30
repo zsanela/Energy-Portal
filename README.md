@@ -16,7 +16,7 @@ Key Control Diagnostics & Dashboard Visuals
 
 Data Model Architecture
 
-The Python ETL pipeline transforms wide utility meter CSVs into a clean star schema optimized for Power BI slicing and DAX time-intelligence measures:
+The Python ETL (Extract, Transform, Load) pipeline transforms wide utility meter CSVs into a clean star schema optimized for Power BI slicing and DAX time-intelligence measures:
 • pbi_dim_buildings (Dimension): Building ID, site ID, primary space usage, square footage, and year built.
 • pbi_fact_hourly_hvac (Fact): Hourly electricity, chilled water, and hot water readings (kWh & normalized EUI), outdoor air/dewpoint temperatures (°F), Heating/Cooling Degree Hours (Base 65°F), BAS schedule mode, and binary fault flags.
 • pbi_summary_bas_audit (Summary): Pre-aggregated facility-level night-to-day electric ratios and total fault hours.
